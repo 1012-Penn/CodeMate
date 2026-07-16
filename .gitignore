@@ -1,0 +1,20 @@
+# API Key 配置（不要提交到仓库）
+.codemate/config.yaml
+
+# Claude Code 工作文件（与项目本身无关）
+.claude/
+
+# 编译产物
+/codemate
+/codemate.exe
+
+# 编辑器 / 系统
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
